@@ -1,18 +1,15 @@
-# Portfolio & Risk Management Dashboard (Public 5-Asset Demo)
+# casamcc.github.io
 
-Self-contained static HTML showcase powered by **100% synthetic demo data** across 5 clean assets (**HYPE, BTC, US TREASURY, GLD, QQQ**) with zero private balances, wallet addresses, or live portfolio holdings.
+Public GitHub Pages site for `casamcc`.
 
-## Publish on GitHub Pages (2 minutes)
+## Structure
 
-1. Create a new **public** GitHub repository (for example `portfolio-risk-demo`).
-2. Upload `index.html` and `.nojekyll` (or push this folder with git):
-   ```bash
-   git init
-   git add index.html .nojekyll README.md
-   git commit -m "Add 5-asset synthetic demo dashboard"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/portfolio-risk-demo.git
-   git push -u origin main
-   ```
-3. In GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `/ (root)` → Save**.
-4. Your live demo URL will appear at `https://<your-username>.github.io/portfolio-risk-demo/`.
+- `index.html` — Portfolio front page linking to selected projects.
+- `risk-dashboard/index.html` — Self-contained static HTML demo of the Portfolio & Risk Management Dashboard powered by 100% synthetic data across 5 assets (**HYPE, BTC, US TREASURY, GLD, QQQ**) with no private balances, wallet addresses, or live holdings.
+- `.nojekyll` — Disables Jekyll processing on GitHub Pages.
+
+## Live URLs
+
+- Front page: https://casamcc.github.io/
+- Risk Management Dashboard: https://casamcc.github.io/risk-dashboard/
+- CryptoWatch: https://casamcc.github.io/cryptowatch/
